@@ -35,12 +35,16 @@ From the list you can mark a task done, reopen it, edit it, or delete it. **New 
 
 | File | Role |
 | --- | --- |
-| `index.js` | Express server, task storage, page routes, and the JSON API |
-| `views/list.ejs` | Task list |
-| `views/add.ejs` | New task form |
-| `views/update.ejs` | Edit form |
-| `views/navbar.ejs` | Top bar |
-| `public/style.css` | Layout and styles |
+| `index.js` | Starts the app and points the server at the frontend folder |
+| `backend/server.js` | Express setup: static files, forms, JSON, and error pages |
+| `backend/pages.js` | HTML routes that render the EJS pages |
+| `backend/api.js` | JSON routes under `/api` |
+| `backend/tasks.js` | Reading, writing, and checking tasks in `data/tasks.json` |
+| `frontend/views/list.ejs` | Task list |
+| `frontend/views/add.ejs` | New task form |
+| `frontend/views/update.ejs` | Edit form |
+| `frontend/views/navbar.ejs` | Top bar |
+| `frontend/public/style.css` | Layout and styles |
 | `data/tasks.json` | Saved tasks, created on first run |
 
 ## JSON API

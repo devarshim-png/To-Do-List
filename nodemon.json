@@ -1,4 +1,4 @@
 {
-  "watch": ["index.js", "src", "views", "public"],
+  "watch": ["index.js", "backend", "frontend"],
   "ext": "js,ejs,css,svg"
 }

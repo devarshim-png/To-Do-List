@@ -22,12 +22,12 @@
       <input type="hidden" name="returnTo" value="<%= returnTo %>">
       <div class="field">
         <label for="title">Title</label>
-        <input id="title" name="title" type="text" maxlength="120" autofocus value="<%= values.title %>" class="<%= errors.title ? 'is-invalid' : '' %>" placeholder="What needs doing?">
+        <input id="title" name="title" type="text" maxlength="120" autofocus value="<%= values.title %>" class="<%= errors.title ? 'is-invalid' : '' %>" placeholder="Add a title">
         <% if (errors.title) { %><p class="err"><%= errors.title %></p><% } %>
       </div>
       <div class="field">
         <label for="description">Description</label>
-        <textarea id="description" name="description" maxlength="1000" rows="4" placeholder="Optional details" class="<%= errors.description ? 'is-invalid' : '' %>"><%= values.description %></textarea>
+        <textarea id="description" name="description" maxlength="1000" rows="4" placeholder="Task description" class="<%= errors.description ? 'is-invalid' : '' %>"><%= values.description %></textarea>
         <% if (errors.description) { %><p class="err"><%= errors.description %></p><% } %>
       </div>
       <div class="pair">
